@@ -1,29 +1,59 @@
 # Arabic-to-English Interlinear Web Viewer Guide
 
-This document explains how `translation_web_view/` is structured and how to replicate this word-by-word interlinear viewer for additional Arabic PDFs.
+This document explains how `hlcp_notes` is structured and how to add additional Arabic mutun.
 
-## 1. Folder Structure
+## 1. Repository & Folder Structure
 
 ```text
-HLCP/
-├── translations_instructions.md
-├── <source>.pdf
-└── translation_web_view/
-    ├── index.html   # Page shell, sticky navigation bar, Google Fonts (Amiri + Inter)
-    ├── styles.css   # RTL flexbox interlinear layout (.interlinear-line / .word-unit)
-    ├── app.js       # Renders pages/blocks/words and wires section/page jump + English toggle
-    ├── data.json    # Source-of-truth structured text & word-by-word glosses
-    └── data.js      # Wrapper (`window.BOOK_DATA = ...;`) for opening index.html via file://
+hlcp_notes/
+├── .github/workflows/deploy.yml  # GitHub Pages static deployment workflow
+├── translations_instructions.md  # This guide
+├── index.html                    # Shared shell (library shelf & book viewer)
+├── styles.css                    # RTL layout, responsive breakpoints, hover tooltips & inline mode
+├── app.js                        # Library shelf, ?book=<slug> routing, bookmarks, hover/tap tooltips
+├── books.json                    # Flat manifest listing all available mutun
+└── books/
+    └── mukhtasar_manar.json      # Structured text & word-by-word glosses per matn
 ```
 
 No third-party JavaScript or CSS libraries are used; everything is plain HTML, CSS, and vanilla JavaScript.
 
 ---
 
-## 2. `data.json` Schema
+## 2. UI, Styling & Interaction Conventions
 
-Each text is represented by a single JSON object:
+### Header & Responsive Layout
+- **Right-aligned Arabic title:** `.topbar-inner` uses `flex-direction: row-reverse` on desktop so `.brand` (Arabic title + English subtitle) sits on the **right** (`align-items: flex-end; text-align: right`) and `.controls` (`← Library`, Section dropdown, Page dropdown, gloss toggle button) sit on the **left**.
+- **Responsive breakpoints (`≤ 768px`, `≤ 640px`, `≤ 480px`):**
+  - On tablet/mobile (`≤ 768px`), `.topbar-inner` stacks vertically with `.brand` on top (right-aligned) and `.controls` full-width below; `scroll-padding-top` increases so jumped-to pages are not covered by the sticky header.
+  - `#section-jump` is width-constrained (`max-width: 15rem` on desktop, `width: 100%` with `text-overflow: ellipsis` on mobile) so long section titles do not overflow narrow viewports.
+  - On small phones (`≤ 480px`), `.controls` uses a 2-column grid with `min-height: 36px` touch targets.
 
+### Hover-Only Meanings (Default) & Inline Toggle
+- **Hover / tap mode (default):** Arabic words flow naturally right-to-left with compact spacing (`gap: 0.35rem 0.25rem`). Each word's `.word-gloss` (containing `.word-en` and optional `.word-note-badge`) is hidden by default and appears as a floating dark tooltip above the word on `:hover` (desktop) or tap (`.is-active` class toggled on click for touchscreens, dismissed when tapping elsewhere) without causing layout shift.
+- **Inline interlinear mode (`body.show-all-gloss`):** Clicking the `#toggle-gloss` button (`Show All English` ↔ `Hover Only`) toggles `body.show-all-gloss`, expanding `.word-gloss` inline underneath every Arabic word.
+
+### Routing & Bookmarks
+- **Library shelf (`/`):** Renders a flat list of all entries from `books.json` with a `Resume p. X` badge when `localStorage` has a saved page for that book.
+- **Book view (`?book=<slug>` or `?book=<slug>#page-<n>`):** Loads `books/<slug>.json`, updates the header title/subtitle, restores either the `#page-<n>` hash or the saved `localStorage` page, and tracks visible pages as you scroll.
+
+---
+
+## 3. `books.json` & Book JSON Schema
+
+### `books.json`
+```json
+[
+  {
+    "slug": "mukhtasar_manar",
+    "title": "مختصر متن المنار للحلبي",
+    "subtitle": "Word-by-Word Interlinear Reference",
+    "pages": 43
+  }
+]
+```
+
+### `books/<slug>.json`
 ```json
 {
   "title": "مختصر متن المنار للحلبي",
@@ -68,43 +98,21 @@ Each text is represented by a single JSON object:
   - `words`: Array of word objects:
     - `ar` *(string)*: Arabic token.
     - `en` *(string)*: Concise word-by-word English gloss.
-    - `note` *(string, optional)*: Highlighted with a dotted underline and small badge underneath the gloss.
+    - `note` *(string, optional)*: Highlighted with a dotted underline and shown inside the `.word-gloss` tooltip/badge.
 
 ---
 
-## 3. Transcription & Glossing Conventions
+## 4. Transcription & Glossing Conventions
 
 1. **Read from rendered page images, not raw PDF text extraction:** Classical Arabic PDFs often embed presentation-form glyphs (`خمتصر` instead of `مختصر`, `احلمد` instead of `الحمد`). Always verify transcription visually against the PDF pages.
 2. **Whitespace tokenization:** Split Arabic words on spaces, keeping attached proclitics/prefixes (`وـ`, `بـ`, `لـ`, `فـ`, `كـ`, `الـ`) with their word (e.g., `والسنة` → `"and the Sunnah"`).
-3. **Word-by-word reference glosses (not full translation):** Keep `en` short so it aligns cleanly under each Arabic word. Use parentheses for implied English words like `(of)` or `(is)`, and include transliterated technical terms where helpful (e.g., `Strict Law (Azimah)`).
+3. **Word-by-word reference glosses (not full translation):** Keep `en` short so it reads cleanly in the hover tooltip and aligns under each Arabic word in `Show All English` mode. Use parentheses for implied English words like `(of)` or `(is)`, and include transliterated technical terms where helpful (e.g., `Strict Law (Azimah)`).
 4. **Editorial/margin marks:** Keep the original printed Arabic word in `ar` and record strikethroughs, corrections, or marginalia in `note`.
 
 ---
 
-## 4. Keeping `data.js` in Sync with `data.json`
+## 5. Adding a New Matn
 
-Browsers block `fetch('data.json')` when `index.html` is opened directly from disk (`file://`), so `app.js` reads `window.BOOK_DATA` from `data.js` in `file://` mode and fetches `data.json` when served over `http://`.
-
-If you edit `data.json`, regenerate `data.js` by wrapping the JSON with `window.BOOK_DATA = ` and a trailing `;` (or edit `data.js` directly if you only view via `file://`).
-
----
-
-## 5. Viewing the Page
-
-- **No server (recommended on Windows without Python):** Double-click `translation_web_view/index.html` to open it in your browser.
-- **With a local Python server (if Python is installed):**
-  ```powershell
-  cd translation_web_view
-  python3.exe -m http.server 8000
-  ```
-  Then visit `http://localhost:8000`.
-
----
-
-## 6. Replicating for a New PDF
-
-1. Copy the `translation_web_view/` folder (excluding `data.json` and `data.js`) to a new folder for the new text (e.g., `wasiyyah_web_view/`).
-2. Update `<title>` and `.brand-ar` in `index.html` to match the new book.
-3. Transcribe and gloss the new PDF page-by-page into `data.json` following the schema above.
-4. Generate `data.js` from `data.json` (`window.BOOK_DATA = <contents of data.json>;`).
-5. Open `index.html` in a browser to verify RTL flow, section/page dropdowns, and word alignment.
+1. Transcribe and gloss the PDF into `books/<slug>.json` following the schema above.
+2. Add an entry (`slug`, `title`, `subtitle`, `pages`) to `books.json`.
+3. Commit and push to `main`—GitHub Pages deploys automatically via `.github/workflows/deploy.yml`.

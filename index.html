@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>مختصر المنار للحلبي — Word-by-Word Interlinear</title>
+  <title>مكتبة المتون — Interlinear Mutun Library</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -13,10 +13,11 @@
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <span class="brand-ar" dir="rtl" lang="ar">مختصر متن المنار للحلبي</span>
-        <span class="brand-en">Word-by-Word Interlinear Reference</span>
+        <span id="brand-ar" class="brand-ar" dir="rtl" lang="ar">مكتبة المتون</span>
+        <span id="brand-en" class="brand-en">Interlinear Mutun Library</span>
       </div>
-      <nav class="controls" aria-label="Document navigation">
+      <nav id="book-controls" class="controls is-hidden" aria-label="Document navigation">
+        <a id="back-to-library" href="./" class="btn btn-link">← Library</a>
         <label class="control-group">
           <span class="control-label">Section</span>
           <select id="section-jump" aria-label="Jump to section">
@@ -37,10 +38,9 @@
   </header>
 
   <main id="document-root" class="document" aria-live="polite">
-    <div class="loading">Loading text…</div>
+    <div class="loading">Loading…</div>
   </main>
 
-  <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
