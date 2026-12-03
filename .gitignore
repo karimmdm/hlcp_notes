@@ -1,0 +1,12 @@
+# Source PDFs
+*.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python / temp scripts
+__pycache__/
+*.pyc
