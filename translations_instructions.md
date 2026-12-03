@@ -116,3 +116,31 @@ No third-party JavaScript or CSS libraries are used; everything is plain HTML, C
 1. Transcribe and gloss the PDF into `books/<slug>.json` following the schema above.
 2. Add an entry (`slug`, `title`, `subtitle`, `pages`) to `books.json`.
 3. Commit and push to `main`—GitHub Pages deploys automatically via `.github/workflows/deploy.yml`.
+
+---
+
+## 6. Adding Markdown Notes & Excalidraw Diagrams
+
+The library also supports `.md` study notes (in `notes/`) and English `.excalidraw` diagrams (in `diagrams/`), displayed in a **Notes & Diagrams** section below **Mutun** on the landing shelf.
+
+### Adding a `.md` Note
+1. Save your Markdown file to `notes/<slug>.md`.
+2. Add an entry to `books.json` with `"type": "note"`:
+   ```json
+   {
+     "slug": "usul_overview",
+     "type": "note",
+     "title": "Usul al-Fiqh Study Notes",
+     "subtitle": "Personal summary & mind maps"
+   }
+   ```
+3. To embed an Excalidraw diagram inside a `.md` note, use standard Markdown image syntax:
+   ```markdown
+   ![Usul Overview](diagrams/usul_overview.excalidraw)
+   ```
+   - On deploy, `.github/workflows/deploy.yml` pre-renders `diagrams/*.excalidraw` to `.svg` via `excalidraw-to-svg` for fast loading (and `app.js` falls back to client-side rendering via `@excalidraw/excalidraw` if `.svg` isn't present locally).
+   - Clicking any rendered diagram opens a full-screen zoomable lightbox.
+
+### Adding a Standalone `.excalidraw` Diagram
+1. Save your diagram to `diagrams/<slug>.excalidraw`.
+2. Add an entry to `books.json` with `"type": "diagram"`.

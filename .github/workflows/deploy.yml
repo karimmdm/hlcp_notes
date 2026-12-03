@@ -26,6 +26,20 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup Node
+        if: hashFiles('diagrams/*.excalidraw') != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Render Excalidraw diagrams to SVG
+        if: hashFiles('diagrams/*.excalidraw') != ''
+        run: |
+          npm install --no-save excalidraw-to-svg
+          for f in diagrams/*.excalidraw; do
+            npx excalidraw-to-svg "$f" "${f%.excalidraw}.svg" || true
+          done
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

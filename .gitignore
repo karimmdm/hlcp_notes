@@ -1,6 +1,9 @@
 # Source PDFs
 *.pdf
 
+# Generated diagram SVGs (built in CI)
+diagrams/*.svg
+
 # OS / Editor
 .DS_Store
 Thumbs.db
@@ -10,3 +13,4 @@ Thumbs.db
 # Python / temp scripts
 __pycache__/
 *.pyc
+node_modules/
