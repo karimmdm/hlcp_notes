@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مختصر المنار للحلبي — Word-by-Word Interlinear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-ar" dir="rtl" lang="ar">مختصر متن المنار للحلبي</span>
+        <span class="brand-en">Word-by-Word Interlinear Reference</span>
+      </div>
+      <nav class="controls" aria-label="Document navigation">
+        <label class="control-group">
+          <span class="control-label">Section</span>
+          <select id="section-jump" aria-label="Jump to section">
+            <option value="">Jump to section…</option>
+          </select>
+        </label>
+        <label class="control-group">
+          <span class="control-label">Page</span>
+          <select id="page-jump" aria-label="Jump to page">
+            <option value="">Page…</option>
+          </select>
+        </label>
+        <button id="toggle-gloss" type="button" class="btn" title="Toggle between hover-only meanings and inline English glosses">
+          Show All English
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="document-root" class="document" aria-live="polite">
+    <div class="loading">Loading text…</div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
