@@ -4,7 +4,7 @@ Zayn al-Dīn Abū al-ʿIzz Ṭāhir ibn al-Ḥasan ibn Ḥabīb al-Ḥalabī al-
 
 >Q: Who authored Mukhtaṣar al-Manār? A: Ibn Ḥabīb al-Ḥalabī (Zayn al-Dīn Ṭāhir ibn al-Ḥasan ibn Ḥabīb al-Ḥalabī, d. 808 AH).
 
->Q: What work is Mukhtaṣar al-Manār an abridgment of, and who wrote it? A: It is an abridgment of Zubdat al-Manār by Imām Abū al-Barakāt al-Nasafī (d. 710 AH), which is his own abridgment of his Manār al-Anwār fī Uṣūl al-Fiqh.
+>Q: What work is Mukhtaṣar al-Manār an abridgment of, and who wrote it? A: It is an abridgment of Zubdat al-Manār by Imām Abū al-Barakāt al-Nasafī (d. 710 AH), or Hafiz al-Din ibn Ahmad al-Nasafi, which is his own abridgment of his Manār al-Anwār fī Uṣūl al-Fiqh.
 
 >Q: What earlier Hanafi uṣūl work is Manār al-Anwār based on? A: Uṣūl al-Bazdawī (Kanz al-Wuṣūl) by Fakhr al-Islām al-Bazdawī.
 
