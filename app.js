@@ -223,6 +223,11 @@
           const svgSrc = normalizedSrc.replace(/\.excalidraw$/, '.svg');
           const frame = wrapDiagramImage(img, svgSrc, normalizedSrc);
           img.replaceWith(frame);
+        } else if (
+          rawSrc &&
+          !/^(https?:|data:|\/|notes\/|diagrams\/|\.\.\/)/.test(rawSrc)
+        ) {
+          img.setAttribute('src', `notes/${rawSrc.replace(/^\.\//, '')}`);
         }
       }
 
