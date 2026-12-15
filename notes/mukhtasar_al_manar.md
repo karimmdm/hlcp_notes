@@ -24,7 +24,7 @@ When an utterance has been coined to mean one thing, either genus or species or 
 
 >Q: Why is ḥayawān ("animal") khāṣṣ, while al-ḥayawānāt ("the animals") is ʿāmm? A: Ḥayawān is coined for one concept (the genus), whereas al-ḥayawānāt is coined to encompass all individual members.
 
->Q: What is the ḥukm (athar) or effect of a khāṣṣ word or phrase? A: It definitively (qaṭ'an) means its coined meaning exclusively, without needing any further clarification (bayān).
+>Q: What is the ḥukm (athar) or effect of a khāṣṣ word or phrase? A: It definitively (qaṭʿan) signifies its single coined meaning, without entertaining further clarification (bayān).
 
 >Q: When an utterance has been coined to mean one thing, either genus or species or an instance, then what is its classification and hukm? A: It is a khāṣṣ utternace and it definitevely means that coined meaning exclusively without a need to clarify it further.
 
@@ -99,13 +99,13 @@ __IF THERE IS ONLY ENOUGH TIME TO FULFILL FAJR WHY IS INTENTION STILL REQUIRED?_
 
 The `asl of the niyyah is the fulfillment of the unrestricted amr and the wasf of the niyyah is for the fullfillment of the various conditions that can restrict the amr. 
 
->Q: What is the difference between the aṣl and the waṣf of the niyyah? A: The aṣl of the niyyah is for fulfilling the unrestricted amr, while the waṣf of the niyyah is for fulfilling the various conditions that can restrict the amr.
+>Q: What is the difference between the aṣl and the waṣf of the niyyah? A: The aṣl fulfills the unrestricted amr; the waṣf fulfills its restricting conditions.
 
 The second time restriction is a condition or description of the amr that is a mi'yār AND a sabab. A mi'yār means the amr itself legislates that the fi'l takes up a measure of time. That means that when the legislated time comes in, necissarily no other action can occur except that specific wasf. For example, ff a person doesn't specify the wasf of Ramadan or specifies some other wasf, like qadah or nafl, then their fast is still a Ramadan fast. The onset of the fasting day during the month of Ramdan necissarily means the obligation of that Ramdan's fast manifested and it taking up the whole fasting day leaves no room for any other fasts. The only exception would be for a traveller in Ramdan becuase they have an option to do any fast and must do ta'ayyin.
 
->Q: What does it mean for a time restriction on an amr to be both a miʿyār and a sabab? A: A miʿyār means the amr legislates that the fiʿl takes up a measure of time, and because it is also the sabab, once that legislated time enters, no other action of that kind can occur except that specific waṣf.
+>Q: What does it mean for a time restriction on an amr to be both a miʿyār and a sabab? A: The act fills the entire span of time (miʿyār), and the time itself causes the obligation (sabab)—so once it enters, only that specific waṣf can occur in it.
 
->Q: If someone in Ramaḍān does not specify the waṣf—or intends qaḍāʾ or nafl—what happens to their fast and why? A: It still counts as a Ramaḍān fast, because the onset of the fasting day manifests the obligation of Ramaḍān's fast (sabab) and taking up the whole day (miʿyār) leaves no room for any other fast.
+>Q: If someone in Ramaḍān does not specify the waṣf—or intends qaḍāʾ or nafl—what happens to their fast and why? A: It still counts as Ramaḍān, because the day triggers the obligation (sabab) and the fast fills the whole day (miʿyār), leaving no room for another fast.
 
 >Q: What is the exception for a traveler in Ramaḍān regarding specifying the waṣf of a fast and their intention? A: A traveler has the option to perform another fast during Ramaḍān, so they must do taʿyīn (specify the waṣf).
 

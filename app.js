@@ -210,7 +210,8 @@
       root.innerHTML = '';
       const article = document.createElement('article');
       article.className = 'markdown-body';
-      article.innerHTML = window.marked ? window.marked.parse(mdText) : `<pre>${mdText}</pre>`;
+      const mdOptions = /(^|_)vocab($|_)/.test(slug) ? { breaks: true } : undefined;
+      article.innerHTML = window.marked ? window.marked.parse(mdText, mdOptions) : `<pre>${mdText}</pre>`;
 
       for (const el of article.querySelectorAll('p, h1, h2, h3, h4, h5, h6, li, blockquote, td, th')) {
         el.setAttribute('dir', 'auto');
