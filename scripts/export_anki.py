@@ -71,18 +71,50 @@ def read_previous_notes(apkg_path: Path) -> dict[str, str]:
     return {guid: flds.split("\x1f", 1)[0] for guid, flds in rows}
 
 
-def write_apkg(cards: list[dict[str, str]], deck_name: str, apkg_path: Path) -> None:
+def write_apkg(
+    cards: list[dict[str, str]],
+    deck_name: str,
+    apkg_path: Path,
+    deck_id: int = DEFAULT_DECK_ID,
+    model: genanki.Model = genanki.BASIC_MODEL,
+) -> None:
     """Write a native .apkg deck with hidden deterministic GUIDs for deduplication."""
-    deck = genanki.Deck(DEFAULT_DECK_ID, deck_name)
+    deck = genanki.Deck(deck_id, deck_name)
     for card in cards:
         note = genanki.Note(
-            model=genanki.BASIC_MODEL,
+            model=model,
             fields=[card["front"], card["back"]],
             guid=card["guid"],
         )
         deck.add_note(note)
 
     genanki.Package(deck).write_to_file(str(apkg_path))
+
+
+def export_deck(
+    md_path: Path,
+    deck_name: str,
+    deck_id: int,
+    cards: list[dict[str, str]],
+    model: genanki.Model = genanki.BASIC_MODEL,
+) -> None:
+    """Write an .apkg deck next to md_path and report any removed card fronts."""
+    apkg_path = md_path.with_suffix(".apkg")
+    previous_notes = read_previous_notes(apkg_path)
+    current_guids = {c["guid"] for c in cards}
+    removed_fronts = [front for guid, front in previous_notes.items() if guid not in current_guids]
+
+    write_apkg(cards, deck_name, apkg_path, deck_id=deck_id, model=model)
+
+    print(f"Found {len(cards)} cards in {md_path}")
+    print(f"Wrote {apkg_path}")
+    if removed_fronts:
+        print(f"Removed since previous .apkg ({len(removed_fronts)} — paste into Anki Browse to delete):")
+        for front in removed_fronts:
+            print(f"  - {front}")
+        escaped_terms = [f'Front:"{front.replace(chr(34), chr(92) + chr(34))}"' for front in removed_fronts]
+        query = f'deck:"{deck_name}" (' + " OR ".join(escaped_terms) + ")"
+        print(f"Anki search: {query}")
 
 
 def main() -> None:
@@ -108,22 +140,7 @@ def main() -> None:
     if not cards:
         raise SystemExit(f"No `>Q: ... A: ...` cards found in {md_path}")
 
-    apkg_path = md_path.with_suffix(".apkg")
-    previous_notes = read_previous_notes(apkg_path)
-    current_guids = {c["guid"] for c in cards}
-    removed_fronts = [front for guid, front in previous_notes.items() if guid not in current_guids]
-
-    write_apkg(cards, args.deck, apkg_path)
-
-    print(f"Found {len(cards)} cards in {md_path}")
-    print(f"Wrote {apkg_path}")
-    if removed_fronts:
-        print(f"Removed since previous .apkg ({len(removed_fronts)} — paste into Anki Browse to delete):")
-        for front in removed_fronts:
-            print(f"  - {front}")
-        escaped_terms = [f'Front:"{front.replace(chr(34), chr(92) + chr(34))}"' for front in removed_fronts]
-        query = f'deck:"{args.deck}" (' + " OR ".join(escaped_terms) + ")"
-        print(f"Anki search: {query}")
+    export_deck(md_path, args.deck, DEFAULT_DECK_ID, cards)
 
 
 if __name__ == "__main__":

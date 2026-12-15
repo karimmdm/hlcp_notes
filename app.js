@@ -209,7 +209,7 @@
 
       root.innerHTML = '';
       const article = document.createElement('article');
-      article.className = 'note-card';
+      article.className = 'markdown-body';
       article.innerHTML = window.marked ? window.marked.parse(mdText) : `<pre>${mdText}</pre>`;
 
       for (const el of article.querySelectorAll('p, h1, h2, h3, h4, h5, h6, li, blockquote, td, th')) {
@@ -251,7 +251,7 @@
 
     root.innerHTML = '';
     const card = document.createElement('div');
-    card.className = 'note-card diagram-standalone';
+    card.className = 'diagram-card diagram-standalone';
     const img = document.createElement('img');
     img.alt = title;
     const frame = wrapDiagramImage(img, svgPath, excalidrawPath);
