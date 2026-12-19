@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
-"""Export `>Q: ... A: ...` cards from Markdown notes to an Anki .apkg deck.
+"""Export `>Q: ... A: ...` cards from notes/mukhtasar_al_manar.md to an Anki .apkg deck.
 
 Usage:
     python3 scripts/export_anki.py
-    python3 scripts/export_anki.py notes/mukhtasar_al_manar.md
 """
 
 from __future__ import annotations
 
-import argparse
 import re
 import sqlite3
 import tempfile
@@ -20,8 +18,10 @@ import genanki
 QA_PATTERN = re.compile(r"^>\s*Q:\s*(.+?)\s+A:\s*(.+)$")
 ID_COMMENT_PATTERN = re.compile(r"\s*<!--\s*id:([a-zA-Z0-9_-]+)\s*-->\s*$")
 
-# Stable deterministic ID for the deck.
+# Stable deterministic ID and fixed source for Mukhtasar al-Manar.
 DEFAULT_DECK_ID = 1842903112
+NOTES_PATH = Path("notes/mukhtasar_al_manar.md")
+DECK_NAME = "Mukhtasar al-Manar"
 
 
 def parse_cards(md_path: Path) -> list[dict[str, str]]:
@@ -118,29 +118,14 @@ def export_deck(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Export Markdown >Q:/A: cards to an Anki .apkg deck.")
-    parser.add_argument(
-        "markdown_file",
-        nargs="?",
-        default="notes/mukhtasar_al_manar.md",
-        help="Path to the Markdown notes file (default: notes/mukhtasar_al_manar.md)",
-    )
-    parser.add_argument(
-        "--deck",
-        default="Mukhtasar al-Manar",
-        help="Anki deck name for the .apkg export (default: Mukhtasar al-Manar)",
-    )
-    args = parser.parse_args()
+    if not NOTES_PATH.exists():
+        raise SystemExit(f"File not found: {NOTES_PATH}")
 
-    md_path = Path(args.markdown_file)
-    if not md_path.exists():
-        raise SystemExit(f"File not found: {md_path}")
-
-    cards = parse_cards(md_path)
+    cards = parse_cards(NOTES_PATH)
     if not cards:
-        raise SystemExit(f"No `>Q: ... A: ...` cards found in {md_path}")
+        raise SystemExit(f"No `>Q: ... A: ...` cards found in {NOTES_PATH}")
 
-    export_deck(md_path, args.deck, DEFAULT_DECK_ID, cards)
+    export_deck(NOTES_PATH, DECK_NAME, DEFAULT_DECK_ID, cards)
 
 
 if __name__ == "__main__":

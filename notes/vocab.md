@@ -44,4 +44,34 @@
 > sent freely without a tether, let loose; in uṣūl/ḥadīth, a report with a disconnected chain (isnād)
 
 > أَغْطَشَ
-> (IV) to make dark, darken (as in Q 79:29, وَأَغْطَشَ لَيْلَهَا)
+> (IV) to make dark, darken
+
+> بُرِّزَتْ
+> (II, مجهول of بَرَّزَ) to be brought forth, laid bare, made fully visible
+
+> مَأْوَى
+> refuge, shelter, abode, final dwelling
+
+> طَامَّة
+> overwhelming calamity, great catastrophe that engulfs everything (from طَمَّ)
+
+> فِيمَ
+> in what? / what have you to do with...? (فِي + اسم استفهام مَا; alif dropped after حرف جر)
+
+> فِيمَا
+> in that which / in what (فِي + اسم موصول مَا; alif kept to distinguish from اسم استفهام فِيمَ)
+
+> مُكِبّ
+> (IV اسم فاعل of أَكَبَّ) falling/bowed face down, hunched over, groveling; also engrossed in (with عَلَى)
+
+> أَنشَأَ
+> (IV) to bring into being, originate, produce, create, establish
+
+> تَعَارُض
+> (VI مَصْدَر) conflict, mutual contradiction, clash; in uṣūl, apparent conflict between two equal proofs (أدلة)
+
+> فَوَائِد
+> (جمع of فَائِدَة) benefits, useful points, insightful notes, takeaways
+
+> بَهِيَّة
+> (مؤنث of بَهِيّ) radiant, splendid, brilliant, magnificent, beautiful

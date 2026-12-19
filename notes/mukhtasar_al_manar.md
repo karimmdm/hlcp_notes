@@ -478,8 +478,20 @@ The naskh of a description of a hukm is like the ziyadah.
 
 >Q: What is abrogating a description (waṣf) of a ḥukm treated like? A: It is treated like an addition (ziyādah).
 
-# The acts of the Prophet ﷺ
-TODO
+# Other aspects
+The actions of the Prophet ﷺ can be either mubah, mustahab, wajib, or fard. The asl is that if its possible to discern the reason behind the prophetic action ﷺ then it should be emulated. Otherwise, the asl is that an action is mbah unless there are other reasons to escalate the demand for that action.
+
+>Q: What is the aṣl regarding an action of the Prophet ﷺ? A: If its reason/status can be discerned, it should be emulated; otherwise, the aṣl is mubāḥ unless there is evidence escalating it (to mustaḥabb, wājib, or farḍ).
+
+WHAT ABOUT THE CASE OF A PERSON WHO MARRIES MORE THAN FOUR WOMAN? WHERE DOES THIS FALL UNDER? 
+
+If anything from the laws of previous nations are recounted by Allah Ta`ala or His Messenger ﷺ without rebuke, then it means its now part of the shariah of our Prophet ﷺ.
+
+>Q: What is the ruling on laws of previous nations recounted by Allah or the Prophet ﷺ without rebuke? A: They become part of the sharīʿah of our Prophet ﷺ.
+
+It is wajib to accept the opinion of the sahaba over qiyas but this is muqayyad. It is also accepted to accept the position of a tab`i over qiyas if they were giving fatwa in the time of the companions radiallhu anhum.
+
+>Q: When is a tābiʿī's position accepted over qiyās? A: When the tābiʿī was giving fatwā during the time of the Ṣaḥābah.
 
 # Ijma and Qiyas
 "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ" (Q 15:9) is the basis for which the ijma is qati because otherwise the ummah could have consensus over batil and therefore there would be no hifz.
