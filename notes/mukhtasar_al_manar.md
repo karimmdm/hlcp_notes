@@ -16,19 +16,21 @@ Meaning both its literal text and meaning of words as it was known at the time o
 
 One must determine what idea the text is pointing to. 
 
-# Bahth al-wada: analysis of coinage
-Before embarking on such a task, for a given phrase one must establish the coinage, wada, of the phrase. 
+# The Kitab and The Categories of Analysis Through Which the Dilalah of the Utterences are Determined
 
-## al-Khass: The specific
-When an utterance has been coined to mean one thing, either genus or species or an instance, then that word or phrase definitevely means that coined meaning exclusively without a need to clarify it further. 
+## Wujuh an nazm min haythu al wada - Aspects of the wording from the persepctive of coinage of words
+Before embarking on such a task, for a given word one must establish the coinage, wada, of the word. 
+
+### al-Khass: The specific
+When a word has been coined to mean one thing, either genus or species or an instance, then that word definitevely means that coined meaning exclusively without a need to clarify it further. 
 
 >Q: Why is ḥayawān ("animal") khāṣṣ, while al-ḥayawānāt ("the animals") is ʿāmm? A: Ḥayawān is coined for one concept (the genus), whereas al-ḥayawānāt is coined to encompass all individual members.
 
->Q: What is the ḥukm (athar) or effect of a khāṣṣ word or phrase? A: It definitively (qaṭʿan) signifies its single coined meaning, without entertaining further clarification (bayān).
+>Q: What is the ḥukm (athar) or effect of a khāṣṣ word? A: It definitively (qaṭʿan) signifies its single coined meaning, without entertaining further clarification (bayān).
 
->Q: When an utterance has been coined to mean one thing, either genus or species or an instance, then what is its classification and hukm? A: It is a khāṣṣ utternace and it definitevely means that coined meaning exclusively without a need to clarify it further.
+>Q: When a word has been coined to mean one thing, either genus or species or an instance, then what is its classification and hukm? A: It is a khāṣṣ word and it definitevely means that coined meaning exclusively without a need to clarify it further.
 
-### The amr specified by the 'ifʿāl form 
+#### The amr specified by the 'ifʿāl form 
 The amr (ifʿāl form) was coined to mean a duty so it defintevly and exclusively means that something must be done without needing any clarification. Therefore it is khāṣṣ.
 
 The prophetic fiʿl, ﷺ, alone does not make anything binding.
@@ -77,7 +79,7 @@ When something is commanded (amr), it is because of its relation, in varying deg
 
 >Q: What are the categories of how a commanded act (amr) relates to goodness (ḥasan), with an example of each? A: (1) Intrinsically ḥasan (e.g., īmān, ṣalāh), (2) ḥasan li-ghayrihī / extrinsically good (e.g., struggle), and (3) mulḥaq bi-hādhā al-qism—attached to the intrinsically good (e.g., zakāh).
 
-#### The amr is of two types: restricted and unrestricted
+##### The amr is of two types: restricted and unrestricted
 
 According to the soundest position, if the amr is unrestricted from time then immediacy is not required.
 
@@ -143,7 +145,7 @@ People of fisq will still go through a period of purification in the hellfire bu
 
 >Q: What is the outcome for believers who are people of fisq? A: People of fisq will go through a period of purification in the Hellfire, but ultimately believers are destined for Jannah.
 
-### The nahi
+#### The nahi
 
 The nahi is either qabīh by virtue of ma`ana intrinsically, either waḏ̣an, by nature (meaning rationally), or legally. Kufr would be something qabih manan intrinsically nature. This mirrors something that his hasan intrinsically. Selling a free man would be something qabih legally.
 
@@ -164,3 +166,348 @@ Doing something that is aqs, inverse, of an amr qatan is makruh and not haram un
 >Q: Does commanding a thing make its opposite (ʿaks / ḍidd) ḥarām? A: No—doing the opposite of an amr is makrūh, not ḥarām (qaṭʿan), unless an explicit naṣṣ prohibits it. But its still prohibited in meaning, just not definitively.
 
 >Q: Using sitting in prayer as an example, what is the ruling of doing the opposite of an amr? A: It is makrūh taḥrīmī, not ḥarām qaṭʿan.
+
+>Q: What is the ruling of the opposite (ʿaks / ḍidd) of a nahy? A: Doing the opposite of a prohibition is sunnah or wājib.
+
+### al-ʿĀm
+The ʿāmm is a word coined for a singular meaning without entertaining any clarifications and it refers to individuals are included in a group by a shared definition.
+
+>Q: What is the definition of al-ʿāmm? A: A word that encompasses individuals sharing a single definition (muttafiqat al-ḥudūd) by way of inclusion (ʿalā sabīl al-shumūl).
+
+The hukm of the amm is that it definitively means its coined meaning without entertaining clarification and it can abrogate the khass. A word can be amm through the morphological form or through meaning, like qawm. There are some words that may be read as khass or amm and that is beyond this level.
+
+>Q: What is the ḥukm of al-ʿāmm? A: It definitively (qaṭʿan) establishes its coined meaning without entertaining clarification, so it can abrogate al-khāṣṣ.
+
+>Q: How can a word be ʿāmm? A: Either through its morphological form and meaning, or through meaning alone (like qawm).
+
+
+### The Mushtarak and the Mu'awwal
+A mushtarak or homonym word has many meanings whose meanings are mutually exclusive; only one meaning applies at a time. All meanings cannot be applied the same time. 
+
+>Q: What is a mushtarak (homonym), and can all its meanings apply at once? A: It has multiple mutually exclusive meanings—only one applies at a time, so all meanings cannot be applied together.
+
+The hukm is to do ta'ammul li yatarajjaha to establish the most contextually appropriate meaning for acting while entertianing that this could be wrong. 
+
+>Q: What is the ḥukm of a mushtarak word? A: One must reflect (taʾammul) to weigh which meaning is most contextually appropriate and act on it while entertaining that it could be wrong.
+
+A khass or ʿamm meaning can only be established after establishing the correct meaning. Depending on how the tarjih is done then the hukm remains zanni or maybe qati.
+
+>Q: When can a mushtarak establish a khāṣṣ or ʿāmm meaning, and how certain is its ḥukm? A: Only after its intended meaning is determined; depending on how the tarjīḥ is done, the ḥukm is either ẓannī or qaṭʿī.
+
+There is not such thing as mushtarak anymore. Once the process of tarjih was completed those homonyms became mu'awwal, interpreted.
+
+>Q: Once tarjīḥ is completed on a mushtarak, what does it become? A: It no longer remains mushtarak—it becomes muʾawwal (interpreted).
+
+# Wujuh al bayan: Aspects of clarity of the meaning of the composition of words
+
+Here its no longer about the words, the words themselves are clear. Now its about determining the murad of the speaker.
+
+## Bahth al zuhur
+The zahir is the apparent meaning of what is said and the obligation is to act according to the apparent meaning.
+
+>Q: What is al-ẓāhir, and what is its ḥukm? A: It is the apparent meaning of what is said, and one must act according to that apparent meaning.
+
+The level of clarity is lifted to nass when explicit context provided by the speaker themself to add clarity.
+
+>Q: What lifts clarity from ẓāhir to naṣṣ? A: Context or framing from the speaker himself that highlights his intended point.
+
+"Ahalla Allahu al-bay`a wa harrama al-riba." The zahir is that bayah is permissible and riba is impermissible but becuase the text is a response: "They said: 'Trade is just like ribā,' so Allah said: 'Allah permitted trade and forbade ribā'" (Q 2:275)
+
+>Q: In "Aḥalla Allāhu al-bayʿa wa ḥarrama al-ribā" (Q 2:275), what is the ẓāhir and what is the naṣṣ? A: The ẓāhir is that trade is permissible and ribā is forbidden; the naṣṣ is that they are not equal (since it responds to the preceding text "trade is just like ribā").
+
+The nass's obligation is to act according to the clearer meaning by the nass and accept that there maybe posibiilty of a majazi (figurative) meaning.
+
+>Q: What is the ḥukm of al-naṣṣ? A: One must act on the clearer meaning while accepting the possibility of a figurative (majāzī) interpretation.
+
+Finally, the composition is mufassar if it has been explained to the point that there is no more possibility of ta'weel beyond the literal meaning. Then the obligation is to act accordingly while entertaining the possibllity of abrogation.
+
+>Q: What is al-mufassar, and what is its ḥukm? A: A text explained so no taʾwīl remains; one must act on it while entertaining the possibility of abrogation (naskh).
+
+The muhkam is when the meaning is so clear and apparent that there is not even possiblity of abrogation. The hukm here is to act according to this meaning without entertaining any other possibility. But at the time of revelation this almost non-existent except perhaps the itiqādi matters.
+
+>Q: What is al-muḥkam, and what is its ḥukm? A: A text so clear that not even abrogation (naskh) is possible; one must act on it without entertaining any other possibility.
+
+## Bahth al khafi
+Something is khafi if the apparent meaning is clear but another case is included in or excluded from the intended meaning meaning. So the obscurity is coming from an ʿāriḍ ghayr al-ṣīghah. The obligation is to inspect the properties of the case to see if it should be included or excluded from the intended meaning. The classic case is if the nabbāsh, grave robber and the ṭarrār, pickpocket, fall under sariqah. Sariqah is a clear, theft from a secure place, but its not sure if these two concepts fall under it.
+
+>Q: What is al-khafī, and what is its ḥukm? A: The apparent meaning is clear, but an incidental factor outside the wording (ʿāriḍ ghayr al-ṣīghah) obscures whether a case falls in or out; one must inspect the case to see if it is included or excluded.
+
+>Q: Why are the nabbāsh (grave-robber) and ṭarrār (pickpocket) classic examples of al-khafī? A: Sariqah itself is clear (theft from a secure place), and the obscurity is whether these cases fall under it.
+
+The mushkil is even more obsucre by virtue of the obscurity coming from nafs al-ṣīghah, its own wording. The obligation is to believe that what is said is true and to do talab, inquiry, and ta'ammul, refelection, until the meaning is clarified. The classic case is "وَإِن كُنتُمْ جُنُبًا فَاطَّهَّرُوا" (Q 5:6). It is unclear if the emphattic fattaharu includes washing the mouth and nostril is included as those can be considered inside or outside based on various other masail. For this case a simple inspection does not suffice, rather cross examining or talab of other masail and reflection over their connections is required.
+
+>Q: What is al-mushkil, and what is its ḥukm? A: Its obscurity comes from the wording itself (nafs al-ṣīghah); one must believe it is true and do inquiry (ṭalab) and reflection (taʾammul) until it becomes clear.
+
+>Q: Why is "وَإِن كُنتُمْ جُنُبًا فَاطَّهَّرُوا" (Q 5:6) a classic example of al-mushkil? A: It is unclear whether faṭṭahharū includes washing the mouth and nostrils, so simple inspection isn't enough—cross-examining other masāʾil and reflection are required.
+
+The mujmal is when words are bundled together but there is no way to understand what it means except by asking the mujmil. The obligation is to suspend judement about it until clarified by the mujmil along with believing in its veracity.
+
+>Q: What is al-mujmal, and what is its ḥukm? A: Words bundled together whose meaning cannot be known without asking the speaker (mujmil); one must believe its truth and suspend judgment until the mujmil clarifies it.
+
+The mutashabih is that which is impossible to ascertain the intended meaning of. The obligation is to to suspend judgement along with believing in its veracity.
+
+>Q: What is al-mutashābih, and what is its ḥukm? A: A text whose intended meaning cannot be ascertained; one must believe its truth and suspend judgment.
+
+# Wujuh al istimal: How is it being used?
+
+Usage is haqiqah if its being used with the meaning it was exactly what it was coined for.
+
+If the usage is other than what it was coined for then it is majaz, figurative.
+
+>Q: What is the difference between ḥaqīqah and majāz? A: Ḥaqīqah uses a word for its exact coined meaning; majāz uses it for something other than what it was coined for.
+
+The majaz is only applicable if there is contextual indicators, otherwise the haqiqah is being used and only one of these can apply in a single expression.
+
+>Q: When does majāz apply, and can ḥaqīqah and majāz both apply to a single expression at once? A: Majāz only applies when contextual indicators are present (otherwise ḥaqīqah applies), and only one can apply to a single expression.
+
+The sarih is an expression whose intended is zahir based on frequent usage and the sarih is the asl of speech.
+
+>Q: What is al-ṣarīḥ? A: An expression whose intended meaning is apparent through frequent usage, and it is the default (aṣl) of speech.
+
+The kinayah is something that is an allegorical expresson and it cannot be acted on until the intenion is made clear or something that takes place of the intention.
+
+>Q: What is al-kināyah, and what is its ḥukm? A: An allusive expression that cannot be acted on until the intention—or something taking its place—is made clear.
+
+# Wuju al wuquf min haythu al-istidlal: Inference or mapping the intended meaning and usage to what is to be done
+
+Taking the apparent primary intended meaning and acting according to it is the ibarat al-nass
+
+>Q: What is ʿibārat al-naṣṣ? A: Taking the apparent primary intended meaning of a text and acting according to it.
+
+The isharat al-nass is a necessary secondary entailment, lazim lughawi, that is deduced directly from the grammar itself.
+
+>Q: What is ishārat al-naṣṣ? A: A necessary secondary entailment (lāzim lughawī) deduced directly from the wording/grammar itself.
+
+Both the ibarat al-nass and isharat al-nass are equal in the level of binding. But if the ibarat in one place conflicts with the isharat in another place the ibarat is more binding.
+
+>Q: How do ʿibārat al-naṣṣ and ishārat al-naṣṣ compare in binding authority? A: They are equally binding, except on conflict—then ʿibārat al-naṣṣ overrides ishārat al-naṣṣ.
+
+The dilalat of the nass is a certain type of implication that extends to unmentioned cases that fit more strongly. Its an implication that any listener would obviously grasp.
+
+>Q: What is dalālat al-naṣṣ? A: An obvious implication any listener immediately grasps, extending the ruling to unmentioned cases that fit even more strongly.
+
+The dilalat has the same inferential authority as the other two but if it conflicts with any of the other two, it submits to the other two.
+
+>Q: How does dalālat al-naṣṣ compare in authority to ʿibārah and ishārah? A: It carries the same inferential authority, but on conflict it yields to both ʿibārah and ishārah.
+
+The ibarat and isharat can have exceptions to whatever general rule that is being expressed. However the dialalat is an obvious branched case on the basis of the language of the people in the zaman al wahi. But because the dilalat case is an inferred rationale, one cannot do takhsis, theorize exceptions for it. It can only transfer the same ruling that the ibarat and isharat carries.
+
+>Q: Why can general ʿibārah and ishārah undergo takhṣīṣ while dalālat al-naṣṣ cannot? A: Dalālah rests on an inferred rationale rather than a general wording, so exceptions (takhṣīṣ) cannot be carved out of it—it simply transfers the text's ruling.
+
+The iqtidah of the nass is some idead that is mahduf in the text but is need for the text to make sense.
+
+>Q: What is iqtiḍāʾ al-naṣṣ? A: An omitted (maḥdhūf) prerequisite needed for the text to make sense or take legal effect. 
+
+# Invalid methods of istidlalat
+
+Tansis does not entail exclusivity of the ruling (takhṣīṣ) to what was explicitly mentioned (the manṣūṣ).
+
+>Q: Does explicitly mentioning one case (tanṣīṣ) restrict the ruling exclusively to it (takhṣīṣ)? A: No—tanṣīṣ does not entail takhṣīṣ (exclusivity to the manṣūṣ).
+
+If one case is restricted, the restriction does not apply to an unrestricted case mentioned elsewhere.
+
+>Q: Does a restriction (taqyīd) on one case automatically apply to an unrestricted (muṭlaq) case mentioned elsewhere? A: No—the muṭlaq is not restricted by (or construed in light of) the muqayyad.
+
+Mentioning two cases or masail together, qiran or wāw al-ʿaṭf, does not necissarily mean the rulings of both are the same because of the proximity of mention in and of itself.
+
+>Q: Does pairing two cases with wāw al-ʿaṭf (qirān in wording) give both the same ruling? A: No—conjunction in wording (qirān fī al-naẓm) does not entail conjunction in the ruling.
+
+# Types of legistlated acts
+The azimah, strict law, can transform into a rukhsa, from a hardship to ease due to an excuse.
+
+>Q: What is the difference between ʿazīmah and rukhṣah? A: ʿAzīmah is the strict default law; rukhṣah is when it shifts from hardship to ease due to an excuse.
+
+Normatively the `azimah is fardh which is established and there is no doubt in it. Its obligated and disbelief in it is kufr. The one who leaves it is fasiq. 
+
+>Q: What defines a farḍ, and what are the rulings for denying or leaving it? A: It is established with no doubt; denying it is kufr, and leaving it makes one a fāsiq.
+
+The wajib is established but there is a shubhah in its establishment. Its obligated but becasue of the shubhah, disbleif does not entail kufr but the one who leaves it is still a fasiq if he is a muqtadi. Fisq is not ascribed to the ammi. In effect its just like the fard, you must do it. The fard amali is the highest level of wujub with the least shubha and disbelief in it is closer to kufr.
+
+>Q: How does wājib differ from farḍ in proof and in denying or leaving it? A: Wājib has shubhah in its proof—so you must act on it like farḍ, denying it is not kufr, and leaving it makes a muqtadī fāsiq (not an ʿāmmī).
+
+>Q: What is a farḍ ʿamalī? A: The highest level of wujūb (with the least shubhah), where denying it is closer to kufr.
+
+According to Abu Yusuf and Muhammad as Shaybani, the witr is sunnah but its wajib to do the qadah.
+
+>Q: What is the ruling of witr according to Abū Yūsuf and Muḥammad al-Shaybānī? A: Witr itself is sunnah, yet making it up (qaḍāʾ) is wājib.
+
+The sunnah is the trodden path and there is a demand to establish it without a fard or wajib obligation.
+
+>Q: What is a sunnah, and what is its ruling? A: It is the trodden religious path, demanded to be established without farḍ or wājib obligation.
+
+The nafl is an increase in ibadat beyond this and there is a reward for the doer and no punishment for the one who leaves it. Begin that action obligates finishing it. The والتطوع is a voluntary action like the nafl.
+
+>Q: What is nafl (and taṭawwuʿ), and what is its ruling? A: Extra voluntary worship—rewarded if done, unpunished if left, yet starting it makes finishing it obligatory.
+
+The mubah is that which is permissible, neither rewarded for it nor punished for leaving it.
+
+>Q: What is mubāḥ? A: What is permissible—neither rewarded for doing it nor punished for leaving it.
+
+# The asbab by which the amr and nahi become obligated on a general shar`i level
+For the salah, the waqt. For the zakat, ownership of the nisab. For sadaqat al fitr its the complete wilayah over an individual, like over oneself or one's child. For the Hajj, the Kaba. For fasting, the month of Ramadan, for taharah its salat. For the ushr (harvest tax) or kharaj (land tax) the sabab is the land. The sabab for transactions is the continuation of the human world.
+
+>Q: What are the asbāb for ṣalāh, ṭahārah, fasting, and Ḥajj? A: Ṣalāh: the time (waqt); ṭahārah: ṣalāh; fasting: the month of Ramaḍān; Ḥajj: the Kaʿbah.
+
+>Q: What are the asbāb for zakāh, ṣadaqat al-fiṭr, and ʿushr / kharāj? A: Zakāh: owning the niṣāb; ṣadaqat al-fiṭr: complete wilāyah over a person (like oneself or one's child); ʿushr / kharāj: the land.
+
+>Q: What is the sabab for transactions (muʿāmalāt)? A: The continuation of the human world.
+
+The punishments are obligated by that which were prohibited. The kaffarat revovle around the punishments and the permissible.
+
+>Q: What are the asbāb for punishments (ʿuqūbāt) and expiations (kaffārāt)? A: Punishments: the prohibited acts they are attributed to; kaffārāt: a matter revolving between prohibition (ḥaẓr) and permissibility (ibāḥah).
+
+# The sunnah
+Its what reaches us regarding the words, action and approval of the Prophet ﷺ.
+
+>Q: What is the Sunnah? A: What reaches us of the Prophet's ﷺ words, actions, and tacit approvals.
+
+## The muttasil reports: the one with chain
+The mutawattir is whats reached by an uncountable number of people to the extent that its impossible for them to have conspired.
+
+>Q: What is a mutawātir report? A: A report transmitted by an uncountable number of people such that collusion to lie is impossible.
+
+The mashur report is not about numbers or transmission. Its the transmision of amal of the fuqaha of the sahaba that is then transmitted by an uncountable number of people. There is no shuhba in the meaning rather the shuhba is from the countability is from the countable number of sahaba.
+
+>Q: What is a mashhūr report, and where does its shubhah come from? A: A report of the Companions' practice later transmitted by an uncountable number of people; its shubhah comes from the countable number of Ṣaḥābah, not its meaning.
+
+The mashhur has a weight similar to the mutawattir.
+
+>Q: What is the weight of a mashhūr report? A: It carries weight similar to the mutawātir.
+
+## The munqati reports: the disconnected
+If there is an apparent break in the chain its called a mursal report. If the report is from a sahabi it is accepted. The number of breaks or omissions in the chain is not a consideration. If its a from the second generation, the Hanafis accepted. If its from the third generation, the majority do not accept the mursal from them but Abu al-Hasan al-Karkhi did.
+
+>Q: How are mursal reports treated across the first three generations in the Ḥanafī school? A: 1st generation (Ṣaḥābah): accepted by all; 2nd generation: accepted by Ḥanafīs; 3rd generation: rejected by the majority, though accepted by Abū al-Ḥasan al-Karkhī.
+
+al-Karkhi (260 AH) wrote Sharh al-Jami al-Kabir & Shar Jami al-Saghir
+
+>Q: What two famous commentaries did Abū al-Ḥasan al-Karkhī write? A: Sharḥ al-Jāmiʿ al-Kabīr and Sharḥ al-Jāmiʿ al-Ṣaghīr.
+
+If there is a musnad version, i.e the chain is complete, then there is no issue in this either.
+
+>Q: What if a report is mursal by one route yet musnad (complete chain) by another? A: It is accepted without issue by those who accept mursal reports.
+
+The non-apparent disconnection happens in two ways; either the transmitter has a deficiency in them as in adalah or something else or there is a stronger opposing report.
+
+>Q: What are the two ways a non-apparent (hidden) disconnection occurs? A: Either a deficiency in the transmitter (such as ʿadālah) or a stronger opposing report.
+
+## Regarding reports (in general) for proof
+If the report is about the huquq of Allah Ta'ala then the khabr wahid (the non mutawattir) is accepted, like the sighting of the moon.
+
+>Q: Is khabar al-wāḥid accepted in ḥuqūq Allāh? A: Yes—for example, in reporting the sighting of the crescent moon.
+
+Abu al Hasan al Kharki did not accept the khabr wahid for the uqubat but the ulema did accept it.
+
+>Q: How did Abū al-Ḥasan al-Karkhī differ on khabar al-wāḥid in punishments (ʿuqūbāt)? A: Al-Karkhī did not accept khabar al-wāḥid for ʿuqūbāt, whereas the majority of scholars did.
+
+Regarding the huquq of the ibad, like in a courtroom or if its a binding contract, then the khabr wahid is not acceptable. Adad and adalah are neaded; meaning that two upright witnesses are needed who say "ashhad".
+
+>Q: What is required for reports in ḥuqūq al-ʿibād involving bindingness (e.g., courtroom or binding contracts)? A: Khabar al-wāḥid is not enough; both number (ʿadad) and uprightness (ʿadālah) are needed—two upright witnesses saying "ashhadu."
+
+It its a non-binding contract like gifts then the khabr wahid is fine (single upright person)
+
+>Q: What suffices for non-binding matters in ḥuqūq al-ʿibād, like gifts? A: A khabar al-wāḥid (a single upright person's report) suffices.
+
+If it binding in one moment and then the binding is released, like the wakeel originally sent to buy something is dismissed, then either adad (two witnesses, adalah not necessary) or khabr wahid (one upright person) suffices.
+
+>Q: For matters binding in one aspect and not another (like dismissing a wakīl), what report suffices? A: Either two witnesses (ʿadad) or a single upright person (khabar wāḥid) suffices.
+
+## Regarding internal belief in the veracity of the khabr
+If one has certainty that the reporting is true then it is mandatory to believe in the khabr and acting in accordance with it.
+
+If one is certain that the reporting is false then it is mandatory to disbelieve in it.
+
+If one is unsure, one suspends their judgement with respect to it.
+
+If they are more sure of one of the possibilties then they don't have to believe in it but act in accordance with it.
+
+>Q: What are the four rulings on belief and action based on a report's likelihood of truth? A: (1) Certain truth: believe and act; (2) Certain falsehood: disbelieve; (3) Uncertain: suspend judgment; (4) More likely true: act on it without believing it with certainty.
+
+## Conflicts in the apparent meanings
+Conflicts only apparently exist if two sources have the same strength.
+
+>Q: When can an apparent conflict (taʿāruḍ) occur between two evidences? A: Only when the two sources are of equal strength.
+
+The method of resolution is to go a level down. If two ayaats of the quran conflict then we go to the sunnah of the Prophet ﷺ. If its between two sunan then through the aqwal of the sahaba. If it can't be settled there then through qiyas. If the conflict is at the level of qiyas then tarjih between the two.
+
+>Q: How are apparent conflicts resolved at each level of evidence? A: Two Qur'anic āyāt → Sunnah; two Sunnahs → Ṣaḥābah's sayings or qiyās; two qiyās → tarjīḥ between them.
+
+If even tarjih can't be done the mujtahid has to go with his best option.
+
+>Q: If tarjīḥ between two analogies isn't possible, what does the mujtahid do? A: He acts on whichever of the two he judges best (by the testimony of his heart).
+
+# Other conflicts
+
+If the same rawiy has two reports then the one with the ziyadah is taken.
+
+>Q: If the same narrator (rāwī) transmits two reports and one includes an addition (ziyādah), which is taken? A: The report with the addition (ziyādah) is taken.
+
+If there are two reports saying apparently differen things and they are from two different rawy then we accept them as two separate riwayah and the qayd of one doesn't affect the other.
+
+>Q: If two differing reports come from two different narrators, how are they treated? A: They are treated as two separate narrations and both are acted upon; the restriction (qayd) of one does not affect the other.
+
+# The kinds of bayan
+
+The bayan taqrir is a bayan, can be connected to the text in question or somewhere else that removes the possibility of majaz or takhsis.
+
+>Q: What is bayān al-taqrīr, and can it be separate from the text? A: It confirms a text to remove the possibility of majāz or takhṣīṣ, and it is valid whether connected or separate.
+
+Or its bayan tafsir. Its for explaining the mujmal meaning.
+
+>Q: What is bayān al-tafsīr? A: Clarification that explains the meaning of a mujmal text.
+
+The bayan taghyir is only applicable if its mawsul (connected) and its for suspendeing a shart or an exception, istithna.
+
+>Q: What is bayān al-taghyīr, and when is it valid? A: Attaching a condition (sharṭ) or an exception (istithnāʾ); it is only valid when connected (mawṣūl).
+
+The bayan ad-darura is the bayan that is needed to understand the text, like the iqtida an-nass.
+
+>Q: What is bayān al-ḍarūrah? A: Clarification needed to understand the text, like iqtiḍāʾ al-naṣṣ.
+
+The bayan tabdil is the bayan for naskh. With respect to the Lawgiver its a matter of a time period that is known to Allah Ta'ala but abrogation from the perspective of the people.
+
+>Q: What is bayān al-tabdīl (naskh) from the people's perspective vs. the Lawgiver's? A: To people it is abrogation, whereas to Allah it clarifies the intended duration of the ruling.
+
+Qiyas and ijma`, becuase they come after zaman al wahiy, cannot do naskh. However the sunnah and the quran can do naskh of each other. And the tilawat and ahkam can be abrogated together or just one of them on their own.
+
+>Q: Can qiyās or ijmāʿ do naskh, and can the Qur'ān and Sunnah abrogate each other? A: Qiyās and ijmāʿ cannot do naskh (they come after revelation); the Qur'ān and Sunnah can abrogate each other.
+
+>Q: Can Qur'anic recitation (tilāwah) and its ruling (ḥukm) be abrogated separately? A: Yes—both can be abrogated together, or either one on its own.
+
+The naskh of a description of a hukm is like the ziyadah.
+
+>Q: What is abrogating a description (waṣf) of a ḥukm treated like? A: It is treated like an addition (ziyādah).
+
+# The acts of the Prophet ﷺ
+TODO
+
+# Ijma and Qiyas
+"إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ" (Q 15:9) is the basis for which the ijma is qati because otherwise the ummah could have consensus over batil and therefore there would be no hifz.
+
+>Q: Why is Q 15:9 ("إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ") cited as the basis that ijmāʿ is qaṭʿī? A: Because if the ummah could reach consensus on falsehood (bāṭil), there would be no preservation (ḥifẓ).
+
+First is the ijamh of the companions. Then there is ijamh of the next generation on something that the sahaba did not have an answer over. The final level is when they concur on one of the opinions of the previous generation that there was khilaf over.
+
+>Q: What are the three levels of ijmāʿ? A: (1) Consensus of the Ṣaḥābah; (2) consensus of the next generation where the Ṣaḥābah left no answer; (3) concurring on one view from an earlier generation's khilāf.
+
+If the ijamh is on something outside of any of the previous opinions that is batil. Because this would entail that this new generation has a new opinion that is correct that none of the previous generation were not on.
+
+>Q: Why is a later consensus outside all opinions of the previous generation bāṭil? A: Because that would imply the entire previous generation missed the correct view.
+
+The qiyas is copying over the hukm of the maqees alayh for the maqees or in other words, copy the hukm from the asl over to the fara. 
+
+>Q: What is qiyās? A: Extending the ḥukm of the original case (aṣl / maqīs ʿalayh) to the new case (farʿ / maqīs).
+
+The conditions entail that if the asl pertains to a very specific nass for it, qiyas cannot be done on it. The asl itself cannot be an istihsan, mukhalif al-qiyas. The fara' has to be exactly like the origianl case and there can't be nass for the fara' itself. The ruling of the fara cannot change after the illah has been established.
+
+>Q: In qiyās, what are the conditions on the original case (aṣl)? A: It cannot belong to a naṣṣ strictly specific to it, and it cannot itself be an exception to analogy (mukhālif li-l-qiyās / istiḥsān).
+
+>Q: In qiyās, what are the conditions on the new case (farʿ)? A: It must share the exact same ʿillah as the aṣl, have no naṣṣ of its own, and not have its ruling changed after the ʿillah is established.
+
+Following the opinion of a sahabi is obligatory and can override qiyas
+
+>Q: What is the status of following the opinion (taqlīd) of a Ṣaḥābī relative to qiyās? A: Following a Ṣaḥābī's opinion is obligatory and overrides qiyās.
+
+The illah (legal cause) is what directly entails the obligation of the ruling from the outset
+
+>Q: What is the ʿillah (legal cause)? A: What directly entails the obligation of the ruling from the outset.
