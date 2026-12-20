@@ -17,7 +17,7 @@ from pathlib import Path
 import genanki
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from export_anki import ID_COMMENT_PATTERN, export_deck
+from export_anki import export_deck
 
 # Distinct deterministic ID for the vocab deck.
 VOCAB_DECK_ID = 1842903113
@@ -36,17 +36,11 @@ def _flush_block(block: list[str], md_name: str, cards: list[dict[str, str]]) ->
     if not back_raw:
         return
 
-    id_match = ID_COMMENT_PATTERN.search(back_raw)
-    explicit_id = id_match.group(1) if id_match else None
-    if id_match:
-        back_raw = ID_COMMENT_PATTERN.sub("", back_raw).strip()
-
-    guid_seed = explicit_id or front_raw
     cards.append(
         {
             "front": front_raw,
             "back": back_raw,
-            "guid": genanki.guid_for(md_name, guid_seed),
+            "guid": genanki.guid_for(md_name, front_raw),
         }
     )
 

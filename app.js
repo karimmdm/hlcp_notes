@@ -210,11 +210,27 @@
       root.innerHTML = '';
       const article = document.createElement('article');
       article.className = 'markdown-body';
-      const mdOptions = /(^|_)vocab($|_)/.test(slug) ? { breaks: true } : undefined;
+      const isVocab = /(^|_)vocab($|_)/.test(slug);
+      const mdOptions = isVocab ? { breaks: true } : undefined;
       article.innerHTML = window.marked ? window.marked.parse(mdText, mdOptions) : `<pre>${mdText}</pre>`;
 
       for (const el of article.querySelectorAll('p, h1, h2, h3, h4, h5, h6, li, blockquote, td, th')) {
         el.setAttribute('dir', 'auto');
+      }
+
+      if (isVocab) {
+        for (const p of article.querySelectorAll('blockquote > p')) {
+          const lines = p.innerHTML.split(/<br\s*\/?>/i);
+          if (lines.length < 2) continue;
+          const wrapper = document.createDocumentFragment();
+          lines.forEach((lineHtml, idx) => {
+            const lineEl = document.createElement('div');
+            lineEl.setAttribute('dir', idx === 0 ? 'auto' : 'ltr');
+            lineEl.innerHTML = lineHtml.trim();
+            wrapper.appendChild(lineEl);
+          });
+          p.replaceWith(wrapper);
+        }
       }
 
       for (const img of article.querySelectorAll('img')) {

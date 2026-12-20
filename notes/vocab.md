@@ -75,3 +75,15 @@
 
 > بَهِيَّة
 > (مؤنث of بَهِيّ) radiant, splendid, brilliant, magnificent, beautiful
+
+> وَضْعًا
+> (مَصْدَر، تمييز) by nature, by original placement/coining, inherently (in uṣūl, contrasted with شَرْعًا)
+
+> مُجَاوِرًا
+> (III اسم فاعل، حال) neighboring, adjacent, alongside, by association (in uṣūl, contrasted with وَصْفًا)
+
+> مُتَّفِقَات
+> (VIII اسم فاعل، جمع مؤنث) agreeing, uniform as in sharing the same definition/bounds (مُتَّفِقَة الْحُدُود)
+
+> شُمُول
+> (مَصْدَر of شَمِلَ) comprehensiveness, encompassing, all-inclusiveness, generality

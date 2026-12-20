@@ -12,6 +12,12 @@
     "pages": 39
   },
   {
+    "slug": "kifayat_al_mubtadi",
+    "title": "كفاية المبتدئ وتذكرة المنتهي",
+    "subtitle": "Mustafa ibn Ahmad al-Isqati — Word-by-Word Interlinear",
+    "pages": 169
+  },
+  {
     "slug": "mukhtasar_al_manar",
     "type": "note",
     "title": "مختصر المنار — Study Notes",
@@ -22,5 +28,11 @@
     "type": "note",
     "title": "المفردات — Vocabulary",
     "subtitle": "Arabic Vocabulary Notes"
+  },
+  {
+    "slug": "unanswered_qs",
+    "type": "note",
+    "title": "Unanswered Questions",
+    "subtitle": "Open Usul al-Fiqh Questions"
   }
 ]

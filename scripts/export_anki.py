@@ -16,7 +16,6 @@ from pathlib import Path
 import genanki
 
 QA_PATTERN = re.compile(r"^>\s*Q:\s*(.+?)\s+A:\s*(.+)$")
-ID_COMMENT_PATTERN = re.compile(r"\s*<!--\s*id:([a-zA-Z0-9_-]+)\s*-->\s*$")
 
 # Stable deterministic ID and fixed source for Mukhtasar al-Manar.
 DEFAULT_DECK_ID = 1842903112
@@ -32,20 +31,13 @@ def parse_cards(md_path: Path) -> list[dict[str, str]]:
         if not match:
             continue
 
-        front_raw, back_raw = match.group(1), match.group(2)
-        id_match = ID_COMMENT_PATTERN.search(back_raw)
-        explicit_id = id_match.group(1) if id_match else None
-        if id_match:
-            back_raw = ID_COMMENT_PATTERN.sub("", back_raw).strip()
-
-        # Key the Anki GUID on an explicit id if present, otherwise on the question text.
-        # Editing the answer updates the existing card in Anki without duplicating it.
-        guid_seed = explicit_id or front_raw.strip()
+        front_raw, back_raw = match.group(1).strip(), match.group(2).strip()
+        # Key the Anki GUID on the question text so editing the answer updates the existing card.
         cards.append(
             {
-                "front": front_raw.strip(),
-                "back": back_raw.strip(),
-                "guid": genanki.guid_for(md_path.name, guid_seed),
+                "front": front_raw,
+                "back": back_raw,
+                "guid": genanki.guid_for(md_path.name, front_raw),
             }
         )
     return cards

@@ -157,6 +157,8 @@ Or, its something qabih in ma`na li ghayrihi, by an extrinsic meaning, or مجا
 
 >Q: Why is trading during Jumuʿah an example of qabīḥ mujāwiran? A: The trade itself is valid, but it occurs while disobeying the command to attend Jumuʿah.
 
+>Q: Why is fasting on the day of Eid an example  of qabīḥ waṣfan? A: Fasting itself is valid but this way of fasting or kind of fasting is deemed impermissible.
+
 These are abstract or conceptual legal things deemed qabih. Things that are hissi, sensory, non-abstract acts. also can fall into the above two types of qubh (extrinsic and instrinsic).
 
 >Q: Can sensory (ḥissī) acts also fall under intrinsic and extrinsic qubḥ? A: Yes—non-abstract sensory acts can fall into both categories of qubḥ.
@@ -165,7 +167,7 @@ Doing something that is aqs, inverse, of an amr qatan is makruh and not haram un
 
 >Q: Does commanding a thing make its opposite (ʿaks / ḍidd) ḥarām? A: No—doing the opposite of an amr is makrūh, not ḥarām (qaṭʿan), unless an explicit naṣṣ prohibits it. But its still prohibited in meaning, just not definitively.
 
->Q: Using sitting in prayer as an example, what is the ruling of doing the opposite of an amr? A: It is makrūh taḥrīmī, not ḥarām qaṭʿan.
+>Q: Using sitting bi-ghayr ʿudhr in prayer as an example, what is the ruling of doing the opposite of an amr? A: Since the command is to stand, sitting bi-ghayri ʿudhrin is makrūh taḥrīmī, not ḥarām qaṭʿan.
 
 >Q: What is the ruling of the opposite (ʿaks / ḍidd) of a nahy? A: Doing the opposite of a prohibition is sunnah or wājib.
 
