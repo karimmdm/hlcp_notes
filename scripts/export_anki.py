@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""Export `>Q: ... A: ...` cards from notes/mukhtasar_al_manar.md to an Anki .apkg deck.
+"""Export `>Q: ... A: ...` cards from a Markdown file to an Anki .apkg deck.
 
 Usage:
     python3 scripts/export_anki.py
+    python3 scripts/export_anki.py notes/kifayat_al_mubtadi.md
+    python3 scripts/export_anki.py notes/kifayat_al_mubtadi.md --deck "Kifayat al-Mubtadi"
 """
 
 from __future__ import annotations
 
+import argparse
+import hashlib
 import re
 import sqlite3
 import tempfile
@@ -17,10 +21,25 @@ import genanki
 
 QA_PATTERN = re.compile(r"^>\s*Q:\s*(.+?)\s+A:\s*(.+)$")
 
-# Stable deterministic ID and fixed source for Mukhtasar al-Manar.
+# Stable deterministic IDs and deck names for known Q&A note files.
 DEFAULT_DECK_ID = 1842903112
-NOTES_PATH = Path("notes/mukhtasar_al_manar.md")
-DECK_NAME = "Mukhtasar al-Manar"
+DEFAULT_NOTES_PATH = Path("notes/mukhtasar_al_manar.md")
+KNOWN_DECKS: dict[str, tuple[str, int]] = {
+    "mukhtasar_al_manar.md": ("Mukhtasar al-Manar", DEFAULT_DECK_ID),
+    "kifayat_al_mubtadi.md": ("Kifayat al-Mubtadi", 1842903114),
+}
+
+
+def resolve_deck_defaults(md_path: Path) -> tuple[str, int]:
+    """Return a stable (deck_name, deck_id) for md_path without colliding across files."""
+    if md_path.name in KNOWN_DECKS:
+        return KNOWN_DECKS[md_path.name]
+
+    deck_name = md_path.stem.replace("_", " ").title()
+    digest = hashlib.sha256(md_path.name.encode("utf-8")).digest()
+    # Map into positive 31-bit signed int range [1_000_000_000, 2_147_483_647].
+    deck_id = 1_000_000_000 + (int.from_bytes(digest[:4], "big") % 1_147_483_647)
+    return deck_name, deck_id
 
 
 def parse_cards(md_path: Path) -> list[dict[str, str]]:
@@ -110,14 +129,41 @@ def export_deck(
 
 
 def main() -> None:
-    if not NOTES_PATH.exists():
-        raise SystemExit(f"File not found: {NOTES_PATH}")
+    parser = argparse.ArgumentParser(
+        description="Export Markdown `>Q: ... A: ...` lines to an Anki .apkg deck."
+    )
+    parser.add_argument(
+        "markdown_file",
+        nargs="?",
+        default=str(DEFAULT_NOTES_PATH),
+        help=f"Path to the Markdown Q&A file (default: {DEFAULT_NOTES_PATH})",
+    )
+    parser.add_argument(
+        "--deck",
+        default=None,
+        help="Anki deck name (default: resolved from file name)",
+    )
+    parser.add_argument(
+        "--deck-id",
+        type=int,
+        default=None,
+        help="Numeric Anki deck ID (default: stable per-file ID)",
+    )
+    args = parser.parse_args()
 
-    cards = parse_cards(NOTES_PATH)
+    md_path = Path(args.markdown_file)
+    if not md_path.exists():
+        raise SystemExit(f"File not found: {md_path}")
+
+    cards = parse_cards(md_path)
     if not cards:
-        raise SystemExit(f"No `>Q: ... A: ...` cards found in {NOTES_PATH}")
+        raise SystemExit(f"No `>Q: ... A: ...` cards found in {md_path}")
 
-    export_deck(NOTES_PATH, DECK_NAME, DEFAULT_DECK_ID, cards)
+    default_deck_name, default_deck_id = resolve_deck_defaults(md_path)
+    deck_name = args.deck or default_deck_name
+    deck_id = args.deck_id if args.deck_id is not None else default_deck_id
+
+    export_deck(md_path, deck_name, deck_id, cards)
 
 
 if __name__ == "__main__":

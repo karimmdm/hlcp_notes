@@ -87,3 +87,13 @@
 
 > شُمُول
 > (مَصْدَر of شَمِلَ) comprehensiveness, encompassing, all-inclusiveness, generality
+
+> تَرْجِيح
+> (II مَصْدَر of رَجَّحَ) giving preponderance/preference, weighing one over another; in uṣūl, preferring one conflicting proof (دليل) over another
+
+> رَجَحَ
+> (I فعل، root of تَرْجِيح) to outweigh, tip the scale, be heavier, prevail, take precedence
+
+> تَعْلِيل
+> (II مَصْدَر of عَلَّلَ) reasoning, giving a cause/rationale, explaining why; in uṣūl/fiqh, identifying or assigning the underlying legal cause (عِلَّة) for a ruling (حُكْم)
+

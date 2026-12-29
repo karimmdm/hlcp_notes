@@ -4,3 +4,10 @@
 
 >How can a word be ʿāmm? Either through its morphological form and meaning, or through meaning alone (like qawm).
 > This seems like the the ism al-jins can be both amm and khass.
+
+> Regaring wujuh al zuhur, the case of the nabbash and the tarrar are considered to develop obscurity from outside of the morphology itself. Can't we say the same for fattaharu and the nose and mouth being external cases as well? I can sense subtelty but cannot understand it.
+
+> How can water recycled in reservoirs be considered purifying?
+
+>Tip of the penis (or its length) entering the vagina or anus of a living being [for both people] necessitates ghusl. What is meant by tip? and why is "length" specified?
+

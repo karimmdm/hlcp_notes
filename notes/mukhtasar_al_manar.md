@@ -236,7 +236,7 @@ Something is khafi if the apparent meaning is clear but another case is included
 
 >Q: Why are the nabbāsh (grave-robber) and ṭarrār (pickpocket) classic examples of al-khafī? A: Sariqah itself is clear (theft from a secure place), and the obscurity is whether these cases fall under it.
 
-The mushkil is even more obsucre by virtue of the obscurity coming from nafs al-ṣīghah, its own wording. The obligation is to believe that what is said is true and to do talab, inquiry, and ta'ammul, refelection, until the meaning is clarified. The classic case is "وَإِن كُنتُمْ جُنُبًا فَاطَّهَّرُوا" (Q 5:6). It is unclear if the emphattic fattaharu includes washing the mouth and nostril is included as those can be considered inside or outside based on various other masail. For this case a simple inspection does not suffice, rather cross examining or talab of other masail and reflection over their connections is required.
+The mushkil is even more obsucre by virtue of the obscurity coming from nafs al-ṣīghah, its own wording. The obligation is to believe that what is said is true and to do talab, inquiry, and ta'ammul, refelection, until the meaning is clarified. The classic case is "وَإِن كُنتُمْ جُنُبًا فَاطَّهَّرُوا" (Q 5:6). It is unclear if the emphattic fattaharu includes washing the mouth and nostril as those can be considered inside or outside based on various other masail. For this case a simple inspection does not suffice, rather cross examining or talab of other masail and reflection over their connections is required.
 
 >Q: What is al-mushkil, and what is its ḥukm? A: Its obscurity comes from the wording itself (nafs al-ṣīghah); one must believe it is true and do inquiry (ṭalab) and reflection (taʾammul) until it becomes clear.
 
@@ -296,7 +296,7 @@ The ibarat and isharat can have exceptions to whatever general rule that is bein
 
 >Q: Why can general ʿibārah and ishārah undergo takhṣīṣ while dalālat al-naṣṣ cannot? A: Dalālah rests on an inferred rationale rather than a general wording, so exceptions (takhṣīṣ) cannot be carved out of it—it simply transfers the text's ruling.
 
-The iqtidah of the nass is some idead that is mahduf in the text but is need for the text to make sense.
+The iqtidah of the nass is some idea that is mahduf in the text but is need for the text to make sense.
 
 >Q: What is iqtiḍāʾ al-naṣṣ? A: An omitted (maḥdhūf) prerequisite needed for the text to make sense or take legal effect. 
 
