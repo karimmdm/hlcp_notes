@@ -2,7 +2,7 @@
 """Export `>Q: ... A: ...` cards from a Markdown file to an Anki .apkg deck.
 
 Usage:
-    python3 scripts/export_anki.py
+    python3 scripts/export_anki.py notes/mukhtasar_al_manar.md
     python3 scripts/export_anki.py notes/kifayat_al_mubtadi.md
     python3 scripts/export_anki.py notes/kifayat_al_mubtadi.md --deck "Kifayat al-Mubtadi"
 """
@@ -21,21 +21,23 @@ import genanki
 
 QA_PATTERN = re.compile(r"^>\s*Q:\s*(.+?)\s+A:\s*(.+)$")
 
-# Stable deterministic IDs and deck names for known Q&A note files.
-DEFAULT_DECK_ID = 1842903112
-DEFAULT_NOTES_PATH = Path("notes/mukhtasar_al_manar.md")
-KNOWN_DECKS: dict[str, tuple[str, int]] = {
-    "mukhtasar_al_manar.md": ("Mukhtasar al-Manar", DEFAULT_DECK_ID),
-    "kifayat_al_mubtadi.md": ("Kifayat al-Mubtadi", 1842903114),
+# Preserve the original hardcoded Anki deck ID for already-imported Mukhtasar al-Manar;
+# all other files derive a deterministic deck ID via SHA-256 of the filename.
+LEGACY_DECK_IDS: dict[str, int] = {
+    "mukhtasar_al_manar.md": 1842903112,
+}
+DECK_NAMES: dict[str, str] = {
+    "mukhtasar_al_manar.md": "Mukhtasar al-Manar",
+    "kifayat_al_mubtadi.md": "Kifayat al-Mubtadi",
 }
 
 
 def resolve_deck_defaults(md_path: Path) -> tuple[str, int]:
-    """Return a stable (deck_name, deck_id) for md_path without colliding across files."""
-    if md_path.name in KNOWN_DECKS:
-        return KNOWN_DECKS[md_path.name]
+    """Return (deck_name, deck_id) using legacy IDs where needed and SHA-256 otherwise."""
+    deck_name = DECK_NAMES.get(md_path.name, md_path.stem.replace("_", " ").title())
+    if md_path.name in LEGACY_DECK_IDS:
+        return deck_name, LEGACY_DECK_IDS[md_path.name]
 
-    deck_name = md_path.stem.replace("_", " ").title()
     digest = hashlib.sha256(md_path.name.encode("utf-8")).digest()
     # Map into positive 31-bit signed int range [1_000_000_000, 2_147_483_647].
     deck_id = 1_000_000_000 + (int.from_bytes(digest[:4], "big") % 1_147_483_647)
@@ -86,7 +88,7 @@ def write_apkg(
     cards: list[dict[str, str]],
     deck_name: str,
     apkg_path: Path,
-    deck_id: int = DEFAULT_DECK_ID,
+    deck_id: int,
     model: genanki.Model = genanki.BASIC_MODEL,
 ) -> None:
     """Write a native .apkg deck with hidden deterministic GUIDs for deduplication."""
@@ -134,9 +136,7 @@ def main() -> None:
     )
     parser.add_argument(
         "markdown_file",
-        nargs="?",
-        default=str(DEFAULT_NOTES_PATH),
-        help=f"Path to the Markdown Q&A file (default: {DEFAULT_NOTES_PATH})",
+        help="Path to the Markdown Q&A file",
     )
     parser.add_argument(
         "--deck",

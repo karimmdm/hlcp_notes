@@ -92,6 +92,71 @@ The waters that are from the natural world is considered puryfing.
 
 >Q: What is the rule on combining wuḍūʾ and tayammum, what is the exception regarding nabīdh al-tamr, and what was Abū Ḥanīfah's final position? A: One cannot combine wuḍūʾ and tayammum except by istiḥsān when only nabīdh al-tamr (date water) is available; however, Abū Ḥanīfah's final position is to perform only tayammum.
 
+>Q: What state must a person be in for wiping over the khuffs to function, and when does the wiping period start? A: They must be worn in a state of complete ṭahārah; the duration begins when wuḍūʾ breaks (not when putting them on).
 
+>Q: What are the wiping durations over the khuffs for the muqīm (resident) and the musāfir (traveler)? A: Muqīm: 1 day and 1 night (24 hours); Musāfir: 3 days and 3 nights (72 hours), starting from when wuḍūʾ breaks.
 
+>Q: What is the farḍ when wiping over the khuffs? A: Wiping with a minimum of three wetted fingers from the tip of the toes to the base of the foot.
+  
+>Q: What is the sunnah when wiping over the khuffs? A: Wetting the whole hand and wiping the full length of the khuff up to the top.
+
+>Q: What are the minimum and maximum durations of ḥayḍ and nifās? A: Ḥayḍ: minimum 3 days, maximum 10 days; Nifās: no minimum, maximum 40 days.
+
+  
+>Q: What is istiḥāḍah, and does it carry any prohibitions? A: Irregular bleeding outside the valid period of ḥayḍ or beyond the 40 days of nifās; it carries no prohibitions (prayer, fasting, etc. remain binding/valid).
+
+  
+>Q: How does a woman experiencing continuous istiḥāḍah perform wuḍūʾ for ṣalāh, and when does it break? A: She makes wuḍūʾ for each ṣalāh's time, and her wuḍūʾ is nullified when that prayer time exits.
+
+  
+>Q: In the birth of twins, when do nifās (lochia) and ʿiddah take effect? A: Nifās begins after the first child is born, while the ʿiddah concludes/takes effect after the second child is born.
+
+  
+>Q: What is the ruling when a miscarriage, clot, or piece of flesh exits? A: If it contains discernible bodily features, it carries the aḥkām of a child (e.g., nifās begins, ʿiddah ends); otherwise, it does not.
+
+  
+>Q: What is the age of menopause (iyās)? A: Fifty lunar years.
+
+>Q: What is ṭahārah ḍarūriyyah, and what is the ruling for a person with a chronic exit of filth? A: It is the concessive purification for someone with a chronic excuse: they make wuḍūʾ for each prayer (time), may pray whatever they wish with it, and must remake wuḍūʾ for the next prayer (time).
+
+  
+>Q: What is the condition of initiation for ṭahārah ḍarūriyyah, and what if the flow can be prevented? A: An entire prayer time must pass without enough time to make a brief wuḍūʾ and brief ṣalāh; if they can do something to prevent the flow (e.g., praying without full sajdah if sajdah triggers nosebleeds), they are obliged to do so.
+
+  
+>Q: What is the condition of continuation for ṭahārah ḍarūriyyah? A: A single instance of that filth exiting within the subsequent prayer time (after the initial prayer time elapses).
+
+  
+>Q: What is the condition of termination for ṭahārah ḍarūriyyah? A: A single complete prayer time elapses in which they are free of the flow (able to make a brief wuḍūʾ and pray a brief ṣalāh).
+
+# Anjas
+>Q: How much heavy filth (najāsah mughallaẓah) is excusable for solid vs. liquid? A: Solid: the extent/weight of a dirham (one mithqāl); Liquid: the extent of the inner palm.
+
+  
+>Q: What does heavy filth (najāsah mughallaẓah) include here? A: Excrement or urine of animals whose meat is not eaten, as well as that of a child who has not yet been weaned (has not started eating solids).
+
+  
+>Q: How is impure ground purified, and why does that suffice for ṣalāh but not for tayammum? A: When the ground dries and the traces of filth disappear—it becomes ṭāhir (valid for ṣalāh), not ṭāhir-muṭahhir (which is a sharṭ for tayammum).
+
+  
+>Q: How is visible filth purified, and what counts as "difficult to remove"? A: By removing the physical filth; any remaining trace difficult to remove is excused, and you are only expected to use room-temperature water.
+
+  
+>Q: How is invisible filth purified? A: By washing it and wringing it out three times such that after each wring the water stops dripping from it.
+
+  
+>Q: How much light filth (najāsah mukhaffafah) is excused on a garment? A: Less than a quarter of the garment (dūn rubʿ al-thawb; noted as a quarter).
+
+  
+>Q: What examples of light filth (najāsah mukhaffafah) are listed here? A: (1) Urine of animals whose meat is eaten (grazing animals); (2) Droppings of birds whose meat is not eaten (predatory birds); (3) Blood of fish; (4) Saliva of donkeys.
+
+>Q: When is istinjāʾ sunnah versus obligatory, and what if one prays without doing it? A: Removing filth from the two exits is sunnah (praying without doing it is makrūh), and it becomes obligatory if the filth goes beyond the point of exit.
+
+  
+>Q: What may be used to perform istinjāʾ, and what is best? A: It is valid to remove the filth with anything (that cleanses), though using water is better.
+
+  
+>Q: What is disliked (makrūh) to use for istinjāʾ? A: The right hand, food, dung or bone (explicitly prohibited by the Messenger ﷺ), and animal feed.
+
+  
+>Q: Which orientations are disliked (makrūh) when relieving oneself / performing istinjāʾ? A: Facing the qiblah or having one's back toward the qiblah.
 
